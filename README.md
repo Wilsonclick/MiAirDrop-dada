@@ -1,5 +1,7 @@
 # MiAirDrop
 
+> **Xiaomi 15 (`dada`, Linux 6.6 / HyperOS 4) Fork**: See **[README-dada.md](README-dada.md)** for Xiaomi 15 `6.6.118` kernel modules (`kernel/wonder-dada/`, `kernel/patches/wlan-dada-6.6.patch`), build scripts (`tools/dada/`), and verified results.
+
 Enables Xiaomi's stock "Share with Apple devices" (AirDrop) on the Xiaomi 17 Pro Max, for sending and
 receiving files with iPhone, iPad and Mac.
 

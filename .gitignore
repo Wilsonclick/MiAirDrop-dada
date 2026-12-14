@@ -16,3 +16,15 @@ lsposed/keystore.properties
 lsposed/keystore/
 *.jks
 *.keystore
+
+# Local Xiaomi 15 (dada) build workspace, ABI dumps, and scratch scripts
+/dada-abi/
+/downloads/
+/upstream-release/
+*.tar.gz
+tools/build_dada_*.py
+tools/build_symvers_dada.py
+tools/fix_*.py
+tools/port_wlan_*.py
+tools/verify_dada_kmods.py
+tools/wsl_*_dada*.sh
